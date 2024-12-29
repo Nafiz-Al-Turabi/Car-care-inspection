@@ -6,3 +6,8 @@
 .p-bg{
     @apply bg-[#90EE90]
 }
+
+
+.font-inter {
+  font-family: "Inter", serif;
+}
