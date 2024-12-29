@@ -1,6 +1,6 @@
 import React from "react";
 import contactImage from './../assets/images/Contact.png'
-import bgImage from './../assets/images/bg.jpg'
+import bgImage from './../assets/images/contact.svg'
 
 const Contact = () => {
     return (
@@ -69,7 +69,7 @@ const Contact = () => {
 
                 <div className="relative py-[100px] px-8 md:px-[70px] bg-no-repeat bg-cover rounded-2xl mt-20 md:mt-[100px]" style={{ backgroundImage: `url(${bgImage})` }}>
                     {/* Background Layer */}
-                    <div className="absolute inset-0 bg-gradient-to-r from-green-600 via-green-400/70 to-transparent rounded-2xl"></div>
+                    {/* <div className="absolute inset-0 bg-gradient-to-r from-green-600 via-green-400/70 to-transparent rounded-2xl"></div> */}
 
                     {/* Main Content */}
                     <div className="relative">
