@@ -41,7 +41,7 @@ const Navbar = () => {
                 >
                     Contact us
                 </a>
-                <ul className="hidden md:flex items-center gap-5">
+                <ul className="hidden md:flex items-center gap-12">
                     <li className="text-base font-semibold">
                     <a href="/" className="nav-link">
                         Home
