@@ -5,7 +5,7 @@ import Navbar from '../Shared/Navbar';
 
 const Layout = () => {
     return (
-        <div>
+        <div className='font-inter'>
             <Navbar />
             <Outlet />
             <Footer />

@@ -1,10 +1,61 @@
-import React from 'react';
+import React from "react";
+import cardsImage from './../assets/images/cards.svg'
+import footerLogo from './../assets/images/f-logo.svg'
+import { MdMail } from "react-icons/md";
 
 const Footer = () => {
     return (
-        <div>
-            This is footer
-        </div>
+        <footer className="bg-gradient text-white pt-[50px] pb-5">
+            <div className="max-w-[1320px] mx-auto px-4 2xl:px-0">
+                <div className="flex flex-col md:flex-row justify-between">
+                    {/* Logo and Main Text */}
+                    <div className="mb-4 md:mb-0">
+                        <img
+                            src={footerLogo}
+                            alt="Global Inspection Hub Logo"
+                            className="h-12 mb-6"
+                        />
+                        <p className="text-base w-[40ch] mb-4">Empowering you to make smarter, safer vehicle purchases.</p>
+                        <button className="mt-2 bg-white text-green-500 px-4 py-2 font-bold rounded-md shadow hover:bg-gray-200">
+                            Check my vehicle now
+                        </button>
+                    </div>
+
+                    {/* Contact Information */}
+                    <div className="mb-4 md:mb-0 text-center md:text-left space-y-6">
+                        <h3 className="font-semibold text-xl">Contact Us</h3>
+                        <p className="flex items-center gap-1 font-bold">  
+                            <MdMail className="text-xl"/>
+                            info@cardhub.com</p>
+                    </div>
+                </div>
+
+
+                {/* Bottom Section */}
+                <div className="flex flex-col md:flex-row justify-between items-center mt-[50px]">
+                    <div className="text-base font-semibold">
+                        &copy; 2024 Global Inspection Hub. All rights reserved.
+                    </div>
+
+                    <div className="flex space-x-4 text-base font-bold mt-2 md:mt-0 ">
+                        <a href="/privacy-policy" className="hover:underline">
+                            Privacy Policy
+                        </a>
+                        <a href="/terms-and-conditions" className="hover:underline">
+                            Terms and Conditions
+                        </a>
+                    </div>
+
+                    <div className="flex space-x-4 mt-2 md:mt-0">
+                        <img
+                            src={cardsImage}
+                            alt="Apple Pay"
+                            className=""
+                        />
+                    </div>
+                </div>
+            </div>
+        </footer>
     );
 };
 
