@@ -1,6 +1,12 @@
+import { useForm } from "react-hook-form";
 import { MdCheckCircle } from "react-icons/md";
 
 const Pricing = () => {
+    const { register, handleSubmit, formState: { errors } } = useForm();
+
+    const onSubmit = (data) => {
+        console.log(data);
+    };
 
     return (
         <div className="bg-gradient py-[50px] pb-[100px]" >
@@ -80,18 +86,24 @@ const Pricing = () => {
                     </a>
                 </div>
 
-                <div className="bg-white rounded-xl p-8  mx-auto shadow-lg mt-[50px]">
+                <form
+                    className="bg-white rounded-xl p-8 mx-auto shadow-lg mt-[50px]"
+                    onSubmit={handleSubmit(onSubmit)}
+                >
                     <div className="md:flex justify-between items-start mb-6">
                         <div className="w-full">
                             <h1 className="text-2xl font-bold mb-2">Get your report now!</h1>
-                            <p className="text-gray-700 text-base  lg:text-base ">
+                            <p className="text-gray-700 text-base lg:text-base">
                                 Don't wait until it's too late. Check your VIN now and drive away with confidence.
                             </p>
                         </div>
-                        <div className="flex justify-end w-full ">
-                        <button className="bg-gradient font-bold border hover:border-black text-white px-6 py-3 rounded-lg transition-colors text-base  mt-4 md:mt-0 ">
-                            Check Now
-                        </button>
+                        <div className="flex justify-end w-full">
+                            <button
+                                type="submit"
+                                className="bg-gradient font-bold border hover:border-black text-white px-6 py-3 rounded-lg transition-colors text-base mt-4 md:mt-0"
+                            >
+                                Check Now
+                            </button>
                         </div>
                     </div>
 
@@ -100,29 +112,38 @@ const Pricing = () => {
                             type="email"
                             placeholder="Your Email"
                             className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+                            {...register('email', { required: 'Email is required' })}
                         />
+                        {errors.email && <span className="text-red-500">{errors.email.message}</span>}
+
                         <input
                             type="tel"
                             placeholder="Your Phone"
                             className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+                            {...register('phone', { required: 'Phone number is required' })}
                         />
+                        {errors.phone && <span className="text-red-500">{errors.phone.message}</span>}
+
                         <input
                             type="text"
                             placeholder="Vin Number"
                             className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+                            {...register('vin', { required: 'VIN number is required' })}
                         />
-                        <select
-                            className=" custom-select rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500 text-gray-500"
+                        {errors.vin && <span className="text-red-500">{errors.vin.message}</span>}
 
+                        <select
+                            className="custom-select rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500 text-gray-500"
+                            {...register('package', { required: 'Please select a package' })}
                         >
-                            <option className="" value="">Please Select</option>
+                            <option value="">Please Select</option>
                             <option value="personal">BASIC $45</option>
                             <option value="business">SILVER $65</option>
                             <option value="dealer">GOLD $78</option>
                         </select>
+                        {errors.package && <span className="text-red-500">{errors.package.message}</span>}
                     </div>
-                </div>
-
+                </form>
             </div>
         </div>
     )
