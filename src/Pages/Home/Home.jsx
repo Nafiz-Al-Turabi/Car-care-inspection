@@ -6,10 +6,9 @@ import Contact from '../../Components/Contact';
 const Home = () => {
     return (
         <div>
-            This is home
+            <GettingStart></GettingStart>
+            <Pricing></Pricing>
             <Contact />
-        <GettingStart></GettingStart>
-        <Pricing></Pricing>
         </div>
     );
 };

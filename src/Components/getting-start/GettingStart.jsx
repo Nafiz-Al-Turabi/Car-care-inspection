@@ -8,7 +8,7 @@ const GettingStart = () => {
         <div className="border-t border-[#EDEDED] py-[50px] mt-20">
             <div className="max-w-[1320px] mx-auto px-4 2xl:px-0">
                     <div className="text-center mb-[50px]">
-                        <h1 className="text-black lg:text-[64px] md:text-[56px] text-[32px] sm:text-[52px] font-[700] tracking-[2.56p] ">Getting Started is <span >Simple</span></h1>
+                        <h1 className="text-black lg:text-[64px] md:text-[56px] text-[32px] sm:text-[52px] font-[700] tracking-[2.56p] ">Getting Started is <span className="bg-gradient text-transparent bg-clip-text">Simple</span></h1>
                         <p className="lg:text-[20px] text-[16px] md:text-[18px] font-[500] mb-[16px] mt-[6px]">Uncover comprehensive insights with a Global Vehicle History Report</p>
                     </div>
                     <div className="md:grid md:grid-cols-3 grid gap-6">
