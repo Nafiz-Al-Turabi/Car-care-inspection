@@ -9,7 +9,7 @@ const Hero = () => {
         <div className='max-w-[1320px] mx-4 xl:mx-auto pt-36'>
             <div className='flex flex-col lg:flex-row-reverse gap-10 lg:gap-0 justify-between'>
                 <div className='flex flex-col gap-4 items-center lg:items-end'>
-                    <h1 className='text-[40px] lg:text-[64px] font-bold leading-tight text-center lg:text-right w-[20ch]'>Helping you choose the Buying a Used Car? Make a <span className='bg-gradient text-transparent bg-clip-text'>Confident Choice.</span></h1>
+                    <h1 className='text-[40px] lg:text-[64px] font-bold leading-tight text-center lg:text-right xl:w-[20ch] text-black lg:text-gray-100'>Helping you choose the Buying a Used Car? Make a <span className='bg-gradient text-transparent bg-clip-text'>Confident Choice.</span></h1>
                     <p className='text-slate-300'>Your Free VIN Check is Just a Click Away!</p>
                     <div className=' mt-4'>
                         <a

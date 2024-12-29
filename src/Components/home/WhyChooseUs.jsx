@@ -1,8 +1,8 @@
 import React from 'react'
-import logo1 from "../../assets/images/choose-1.svg"
-import logo2 from "../../assets/images/choose-2.svg"
-import logo3 from "../../assets/images/choose-3.svg"
-import logo4 from "../../assets/images/choose-4.svg"
+import logo1 from "../../assets/images/icon-1.png"
+import logo2 from "../../assets/images/icon-2.png"
+import logo3 from "../../assets/images/icon-3.png"
+import logo4 from "../../assets/images/icon-4.png"
 
 const WhyChooseUs = () => {
   return (
