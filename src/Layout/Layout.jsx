@@ -4,7 +4,7 @@ import Footer from '../Shared/Footer';
 
 const Layout = () => {
     return (
-        <div>
+        <div className='font-inter'>
             <Outlet />
             <Footer />
         </div>
