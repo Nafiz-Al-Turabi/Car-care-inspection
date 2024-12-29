@@ -2,7 +2,7 @@ import React from "react";
 
 const TermsAndConditions = () => {
     return (
-        <div className="min-h-screen   py-20">
+        <div className="min-h-screen pt-32 pb-20">
             <div className="max-w-[1320px] mx-auto text-justify md:text-left bg-white px-4 2xl:px-0">
                 <h1 className="text-3xl font-bold text-gray-800 mb-6 text-center">
                     Terms and Conditions

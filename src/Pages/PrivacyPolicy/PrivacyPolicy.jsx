@@ -2,7 +2,7 @@ import React from "react";
 
 const PrivacyPolicy = () => {
     return (
-        <div className="min-h-screen  px-6 py-24">
+        <div className="min-h-screen px-6 pt-32 pb-20">
             <div className="max-w-[1320px] mx-auto bg-white 2xl:px-0">
                 <h1 className="text-3xl text-center font-bold text-gray-800 mb-6">
                     Privacy Policy

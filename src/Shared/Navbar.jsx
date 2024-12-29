@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -35,33 +36,38 @@ const Navbar = () => {
                     alt="Logo"
                     />
                 </a>
-                <a
-                    href="#contact"
+                <Link
+                    to="/#contact"
                     className="hidden md:block bg-gradient-to-b to-green-500 from-green-400 px-5 py-[10px] text-white text-base font-semibold rounded-lg hover:bg-red-400"
                 >
                     Contact us
-                </a>
+                </Link>
                 <ul className="hidden md:flex items-center gap-12">
                     <li className="text-base font-semibold">
-                    <a href="/" className="nav-link">
-                        Home
-                    </a>
+                        <Link to="/#hero" className="nav-link">
+                            Home
+                        </Link>
                     </li>
                     <li className="text-base font-semibold">
-                    <a href="#aboutus" className="nav-link">
-                        About Us
-                    </a>
+                        <Link to="/#why-choose-us" className="nav-link">
+                            About Us
+                        </Link>
                     </li>
                     <li className="text-base font-semibold">
-                    <a href="#services" className="nav-link">
-                        Services
-                    </a>
+                        <Link to="/#getting-start" className="nav-link">
+                            Services
+                        </Link>
                     </li>
                     <li className="text-base font-semibold">
-                    <a href="#pricing" className="nav-link">
-                        Pricing
-                    </a>
+                        <Link to="/#pricing" className="nav-link">
+                            Pricing
+                        </Link>
                     </li>
+                    {/* <li className="text-base font-semibold">
+                        <Link to="/#contact" className="nav-link">
+                            Contact Us
+                        </Link>
+                    </li> */}
                 </ul>
                 <a
                     href="/"
@@ -110,31 +116,30 @@ const Navbar = () => {
                 </button>
                 <ul className="flex flex-col items-start gap-5 mt-20 ml-5">
                     <li className="text-base font-semibold">
-                    <a href="/" className="nav-link" onClick={toggleMenu}>
-                        Home
-                    </a>
+                        <Link to="/" className="nav-link" onClick={toggleMenu}>
+                            Home
+                        </Link>
                     </li>
                     <li className="text-base font-semibold">
-                    <a href="#aboutus" className="nav-link" onClick={toggleMenu}>
-                        About Us
-                    </a>
+                        <Link to="/#why-choose-us" className="nav-link" onClick={toggleMenu}>
+                            About Us
+                        </Link>
                     </li>
                     <li className="text-base font-semibold">
-                    <a href="#services" className="nav-link" onClick={toggleMenu}>
-                        Services
-                    </a>
+                        <Link to="/#getting-start" className="nav-link" onClick={toggleMenu}>
+                            Services
+                        </Link>
                     </li>
                     <li className="text-base font-semibold">
-                    <a href="#pricing" className="nav-link" onClick={toggleMenu}>
-                        Pricing
-                    </a>
+                        <Link to="/#pricing" className="nav-link" onClick={toggleMenu}>
+                            Pricing
+                        </Link>
                     </li>
-                    <a
-                        href="#contact"
-                        className="bg-gradient-to-b to-green-500 from-green-400 px-5 py-[10px] text-white text-base font-semibold rounded-lg hover:bg-red-400"
-                    >
-                        contact us
-                    </a>
+                    <li className="text-base font-semibold">
+                        <Link to="/#contact" className="nav-link" onClick={toggleMenu}>
+                            Contact Us
+                        </Link>
+                    </li>
                 </ul>
                 </div>
             </nav>
