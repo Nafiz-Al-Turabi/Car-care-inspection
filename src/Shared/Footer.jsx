@@ -15,14 +15,14 @@ const Footer = () => {
                             alt="Global Inspection Hub Logo"
                             className="h-12 mb-6"
                         />
-                        <p className="text-base w-[40ch] mb-4">Empowering you to make smarter, safer vehicle purchases.</p>
-                        <button className="mt-2 bg-white text-green-500 px-4 py-2 font-bold rounded-md shadow hover:bg-gray-200">
+                        <p className="text-base md:w-[40ch] mb-4">Empowering you to make smarter, safer vehicle purchases.</p>
+                        <button className="mt-2 bg-white text-green-500 px-4 py-2.5 font-bold rounded-md shadow hover:bg-gray-200">
                             Check my vehicle now
                         </button>
                     </div>
 
                     {/* Contact Information */}
-                    <div className="mb-4 md:mb-0 text-center md:text-left space-y-6">
+                    <div className="mb-4 md:mb-0 text-left space-y-6">
                         <h3 className="font-semibold text-xl">Contact Us</h3>
                         <p className="flex items-center gap-1 font-bold">  
                             <MdMail className="text-xl"/>
@@ -32,12 +32,12 @@ const Footer = () => {
 
 
                 {/* Bottom Section */}
-                <div className="flex flex-col md:flex-row justify-between items-center mt-[50px]">
+                <div className="flex flex-col md:flex-row justify-between space-y-5 md:space-y-0 items-center mt-[50px]">
                     <div className="text-base font-semibold">
                         &copy; 2024 Global Inspection Hub. All rights reserved.
                     </div>
 
-                    <div className="flex space-x-4 text-base font-bold mt-2 md:mt-0 ">
+                    <div className=" flex flex-col  text-center md:flex-row space-y-5 md:space-y-0 md:space-x-10 text-base font-bold mt-2 md:mt-0 ">
                         <a href="/privacy-policy" className="hover:underline">
                             Privacy Policy
                         </a>
