@@ -18,11 +18,11 @@ const Contact = () => {
 
                     {/* Right Form Section */}
                     <div className="lg:w-1/2 ">
-                        <h2 className="text-6xl font-bold text-gray-900 mb-4 leading-[120%]">
-                            Have Questions? <br />
-                            <span className="bg-gradient text-transparent  bg-clip-text">Let's Talk.</span>
+                        <h2 className=" text-4xl lg:text-5xl xl:text-[64px] font-bold text-gray-900 mb-4">
+                            Have Questions? 
+                            <span className=" block mt-5 bg-gradient text-transparent  bg-clip-text">Let's Talk.</span>
                         </h2>
-                        <p className="text-gray-600 font-semibold mb-8">
+                        <p className="text-gray-800 font-semibold mb-8">
                             Our support team is here to guide you every step of the way.
                         </p>
 
