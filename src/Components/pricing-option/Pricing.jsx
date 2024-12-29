@@ -76,21 +76,23 @@ const Pricing = () => {
                 </div>
                 <div className="mt-[50px] text-center">
                     <a href="">
-                        <button className="text-green-500 btn bg-white px-[20px] py-[12px] rounded-[8px] font-[600]">Check my vehicle now</button>
+                        <button className="text-green-500 btn bg-white px-[20px] hover:bg-zinc-100 duration-300 ease-in-out py-[12px] rounded-[8px] font-[600]">Check my vehicle now</button>
                     </a>
                 </div>
 
                 <div className="bg-white rounded-xl p-8  mx-auto shadow-lg mt-[50px]">
-                    <div className="flex justify-between items-start mb-6">
-                        <div>
+                    <div className="md:flex justify-between items-start mb-6">
+                        <div className="w-full">
                             <h1 className="text-2xl font-bold mb-2">Get your report now!</h1>
-                            <p className="text-gray-700">
+                            <p className="text-gray-700 text-base  lg:text-base ">
                                 Don't wait until it's too late. Check your VIN now and drive away with confidence.
                             </p>
                         </div>
-                        <button className="bg-gradient font-bold border hover:border-black text-white px-6 py-3 rounded-lg transition-colors">
+                        <div className="flex justify-end w-full ">
+                        <button className="bg-gradient font-bold border hover:border-black text-white px-6 py-3 rounded-lg transition-colors text-base  mt-4 md:mt-0 ">
                             Check Now
                         </button>
+                        </div>
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
@@ -110,7 +112,8 @@ const Pricing = () => {
                             className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
                         />
                         <select
-                            className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500 text-gray-500"
+                            className=" custom-select rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500 text-gray-500"
+
                         >
                             <option className="" value="">Please Select</option>
                             <option value="personal">BASIC $45</option>

@@ -5,7 +5,7 @@ import logo3 from "../../assets/images/getting3.png"
 const GettingStart = () => {
 
     return(
-        <div className="border-t border-[#EDEDED] py-[50px] mt-20">
+        <div className="border-t border-[#EDEDED] py-[50px] bg-[#fafafa]">
             <div className="max-w-[1320px] mx-auto px-4 2xl:px-0">
                     <div className="text-center mb-[50px]">
                         <h1 className="text-black lg:text-[64px] md:text-[56px] text-[32px] sm:text-[52px] font-[700] tracking-[2.56p] ">Getting Started is <span className="bg-gradient text-transparent bg-clip-text">Simple</span></h1>
@@ -32,7 +32,7 @@ const GettingStart = () => {
                     </div>
                     <div className="mt-[50px] text-center">
                        <a href="">
-                       <button className="text-white btn bg-gradient px-[20px] py-[12px] rounded-[8px] font-[600]">Check my vehicle now</button>
+                       <button className="text-white btn bg-gradient px-[20px] py-[12px] rounded-[8px] font-[600] hover:border-black border">Check my vehicle now</button>
                        </a>
                     </div>
             </div>
