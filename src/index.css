@@ -15,3 +15,13 @@
 .font-inter {
   font-family: "Inter", serif;
 }
+
+::selection {
+    background-color: #4caf50; 
+    color: white;
+  }
+  
+::-moz-selection {
+    background-color: #4caf50; 
+    color: white;
+  }

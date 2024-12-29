@@ -24,8 +24,8 @@ const Footer = () => {
                     {/* Contact Information */}
                     <div className="mb-4 md:mb-0 text-left space-y-6">
                         <h3 className="font-semibold text-xl">Contact Us</h3>
-                        <p className="flex items-center gap-1 font-bold">  
-                            <MdMail className="text-xl"/>
+                        <p className="flex items-center gap-1 font-bold">
+                            <MdMail className="text-xl" />
                             info@cardhub.com</p>
                     </div>
                 </div>
@@ -38,10 +38,10 @@ const Footer = () => {
                     </div>
 
                     <div className=" flex flex-col  text-center md:flex-row space-y-5 md:space-y-0 md:space-x-10 text-base font-bold mt-2 md:mt-0 ">
-                        <a href="/" className="hover:underline">
+                        <a href="/privacy-policy" className="hover:underline">
                             Privacy Policy
                         </a>
-                        <a href="/" className="hover:underline">
+                        <a href="/terms-and-conditions" className="hover:underline">
                             Terms and Conditions
                         </a>
                     </div>
