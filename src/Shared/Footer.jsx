@@ -38,10 +38,10 @@ const Footer = () => {
                     </div>
 
                     <div className=" flex flex-col  text-center md:flex-row space-y-5 md:space-y-0 md:space-x-10 text-base font-bold mt-2 md:mt-0 ">
-                        <a href="/privacy-policy" className="hover:underline">
+                        <a href="/" className="hover:underline">
                             Privacy Policy
                         </a>
-                        <a href="/terms-and-conditions" className="hover:underline">
+                        <a href="/" className="hover:underline">
                             Terms and Conditions
                         </a>
                     </div>
