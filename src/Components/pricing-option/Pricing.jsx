@@ -3,7 +3,7 @@ import { MdCheckCircle } from "react-icons/md";
 const Pricing = () => {
 
     return (
-        <div className="bg-gradient py-[50px]">
+        <div className="bg-gradient py-[50px] pb-[100px]" >
             <div className="max-w-[1320px] mx-auto px-4 2xl:px-0">
                 <div className="text-center mb-[40px]">
                     <h1 className="text-white lg:text-[55px] md:text-[46px] text-[32px] font-[700]">Pricing Options for Every Need</h1>
