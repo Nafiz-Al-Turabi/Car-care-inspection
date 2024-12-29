@@ -5,7 +5,7 @@ import { MdMail } from "react-icons/md";
 
 const Footer = () => {
     return (
-        <footer className="bg-gradient-to-b to-green-500 fron text-white pt-[50px] pb-5">
+        <footer className="bg-gradient text-white pt-[50px] pb-5">
             <div className="max-w-[1320px] mx-auto px-4 2xl:px-0">
                 <div className="flex flex-col md:flex-row justify-between">
                     {/* Logo and Main Text */}

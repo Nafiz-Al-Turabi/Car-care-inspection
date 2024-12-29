@@ -7,6 +7,10 @@
     @apply bg-[#90EE90]
 }
 
+.bg-gradient{
+    @apply bg-gradient-to-b to-green-500 from-[#90EE90]
+}
+
 
 .font-inter {
   font-family: "Inter", serif;
