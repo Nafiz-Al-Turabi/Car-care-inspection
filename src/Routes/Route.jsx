@@ -6,7 +6,9 @@ import Home from "../Pages/Home/Home";
 import PrivacyPolicy from "../Pages/PrivacyPolicy/PrivacyPolicy";
 import TermsAndConditions from "../Pages/TermsAndConditions/TermsAndConditions";
 
-export const router = createBrowserRouter([
+
+
+export const router = createBrowserRouter([ 
     {
         path: "/",
         element: <Layout />,

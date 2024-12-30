@@ -1,19 +1,17 @@
 import React, { useEffect, useRef } from 'react'
 import { useForm } from 'react-hook-form';
 
-const ReportForm = ({ values }) => {
+const ReportForm = ({ values,isFocus }) => {
     const { register, handleSubmit, formState: { errors } } = useForm();
-
     const emailInputRef = useRef(null); 
-    console.log(values,"vakluesssssssssssssssss")
+
 
     useEffect(() => {
 
-        console.log(values,"vakluesssssssssssssssss---------------useEffect")
-        if (values  && emailInputRef.current) {
-            emailInputRef.current.focus(); // Set focus when `values` is true
+        if ( (values  || isFocus ) && emailInputRef.current) {
+            emailInputRef.current.focus(); 
         }
-    }, [values]);
+    }, [values , isFocus ]);
 
     const onSubmit = (data) => {
         console.log('data', data)
@@ -29,9 +27,6 @@ const ReportForm = ({ values }) => {
                     <div className="mt-4 flex flex-col gap-4">
                         <div className="">
                             <div className="form-group ">
-                                {/* <input   ref={emailInputRef} className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full outline-none focus:border-green-400" required="" name="email" placeholder="Your Email" type="email" id="email"
-                            
-                            /> */}
                                 <input
                                     ref={emailInputRef} // Attach the ref to the input
                                     className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full outline-none focus:border-green-400"
