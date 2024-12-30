@@ -4,12 +4,8 @@ import footerLogo from './../assets/images/f-logo.svg'
 import { MdMail } from "react-icons/md";
 import { Link, useNavigate } from "react-router-dom";
 
-const Footer = () => {
-    const navigate = useNavigate();
-    
-        const handleScrollToHero = () => {
-            navigate('#hero');
-        };
+const Footer = ({handleScrollToHero}) => {
+   
     return (
         <footer className="bg-gradient text-white pt-[50px] pb-5">
             <div className="max-w-[1320px] mx-auto px-4 2xl:px-0">

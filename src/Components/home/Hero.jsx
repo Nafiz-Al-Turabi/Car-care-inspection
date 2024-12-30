@@ -4,7 +4,7 @@ import MarqueText from '../hero/MarqueText'
 import ReportForm from '../hero/ReportForm'
 
 
-const Hero = ({values}) => {
+const Hero = ({values,isFocus}) => {
 
 
 
@@ -18,7 +18,7 @@ const Hero = ({values}) => {
                         <p className='text-slate-50'>Your Car Inspection Report is just a click away!</p>
                     </div>
                     <div className='w-full flex justify-start'>
-                        <ReportForm values = {values} />
+                        <ReportForm values = {values} isFocus = {isFocus} />
                     </div>
                 </div>
             </div>
