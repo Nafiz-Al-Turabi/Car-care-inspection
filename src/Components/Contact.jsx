@@ -14,55 +14,55 @@ import "./contact.css"
 const testimonials = [
     {
         id: 1,
-        name: "John Doe",
+        name: "Nafiz Al Turabi",
         rating: 5,
         review: "Amazing service! The process was smooth, and I love my new car. Highly recommended!",
-        profileImage: "https://via.placeholder.com/150/1.png",
+        profileImage: "https://i.ibb.co.com/cYfB1gj/converted-98cfa563-2e27-481e-8658-734067101045.jpg",
     },
     {
         id: 2,
         name: "Jane Smith",
         rating: 5,
         review: "Great selection of cars and excellent customer support. I couldn't be happier!",
-        profileImage: "https://via.placeholder.com/150/2.png",
+        profileImage: "https://i.ibb.co.com/P1x2P0S/agent3.png",
     },
     {
         id: 3,
         name: "Michael Johnson",
         rating: 5,
         review: "Fantastic experience from start to finish. They made buying a car so easy!",
-        profileImage: "https://via.placeholder.com/150/3.png",
+        profileImage: "https://i.ibb.co.com/W5bCbfR/agent1.png",
     },
     {
         id: 4,
         name: "Emily Davis",
         rating: 5,
         review: "Top-notch service! The staff was friendly, and I got the best deal on my car.",
-        profileImage: "https://via.placeholder.com/150/4.png",
+        profileImage: "https://i.ibb.co.com/86qGByg/agent4.png",
     },
     {
         id: 5,
         name: "David Wilson",
         rating: 5,
         review: "Quick and hassle-free. They really know how to take care of their customers.",
-        profileImage: "https://via.placeholder.com/150/5.png",
+        profileImage: "https://i.ibb.co.com/cLNJ0xR/converted-b539af53-086d-47b9-9dcd-7789a6bda741.jpg",
     },
     {
         id: 6,
         name: "Sarah Brown",
         rating: 5,
         review: "I’m absolutely thrilled with my  car. Great quality and amazing support throughout!",
-        profileImage: "https://via.placeholder.com/150/6.png",
+        profileImage: "https://i.ibb.co.com/HgsM0Rr/agent2.png"
     },
 ];
 
 const NextArrow = ({ onClick }) => {
     return (
         <div
-            className="absolute top-1/2 right-0 transform -translate-y-1/2    cursor-pointer  z-10"
+            className="absolute top-1/2 right-0 transform -translate-y-1/2 cursor-pointer z-10"
             onClick={onClick}
         >
-            <MdOutlineArrowForwardIos  className=" text-[#90ee90] text-2xl" />
+            <MdOutlineArrowForwardIos  className=" text-white bg-[#90ee90] h-10 w-10 p-2 rounded-lg text-2xl" />
 
         </div>
     );
@@ -72,10 +72,10 @@ const NextArrow = ({ onClick }) => {
 const PrevArrow = ({ onClick }) => {
     return (
         <div
-            className="absolute top-1/2 left-0 transform -translate-y-1/2   z-10"
+            className="absolute top-1/2 left-0 transform -translate-y-1/2 cursor-pointer z-10"
             onClick={onClick}
         >
-           <MdOutlineArrowBackIos className=" text-[#90ee90] text-2xl"/>
+           <MdOutlineArrowBackIos className=" text-white bg-[#90ee90] h-10 w-10 p-2 rounded-lg text-2xl"/>
         </div>
     );
 };
@@ -120,7 +120,8 @@ const Contact = () => {
             breakpoint: 767,
             settings: {
               slidesToShow: 1,
-              dots: false,
+              nextArrow: '',
+              prevArrow: '',
             },
           },
         ],
@@ -232,13 +233,13 @@ const Contact = () => {
                 {/* will slider */}
                 <div className="bg-zinc-50  pt-[50px] md:pb-[100px] pb-[50px] mt-[50px]">
                     <div className="max-w-[1320px] mx-auto px-4 2xl:px-0">
-                    <h2 className="text-3xl font-bold text-center text-black mb-8">
-                        What Our Customers Say
+                    <h2 className="text-3xl lg:text-5xl xl:text-[64px] font-bold text-center text-black mb-8">
+                        What Our <span className="bg-gradient bg-clip-text text-transparent">Customers</span> Say
                     </h2>
-                    <Slider {...settings} className="px-7">
+                    <Slider {...settings} className="md:px-2">
                         {testimonials.map(({ id, name, rating, review, profileImage }) => (
                             <div key={id} className="py-4">
-                                <div  className="px-6 md:p-3 lg:p-4 bg-white shadow-md  rounded-lg text-center   mx-3 ">
+                                <div  className="p-6 md:p-3 lg:p-4 bg-white shadow-md  rounded-lg text-center mx-3 ">
                                 <div className="flex justify-center mb-4 ">
                                     <img
                                         src={profileImage}

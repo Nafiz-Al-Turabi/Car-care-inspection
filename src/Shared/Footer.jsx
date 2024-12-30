@@ -1,6 +1,6 @@
 import React from "react";
 import cardsImage from './../assets/images/cards.svg'
-import footerLogo from './../assets/images/f-logo.svg'
+import footerLogo from './../assets/images/logo.svg'
 import { MdMail } from "react-icons/md";
 import { Link, useNavigate } from "react-router-dom";
 
