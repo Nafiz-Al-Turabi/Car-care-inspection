@@ -29,7 +29,7 @@ const Footer = ({handleScrollToHero}) => {
                         <h3 className="font-semibold text-xl">Contact Us</h3>
                         <p className="flex items-center gap-1 font-bold">
                             <MdMail className="text-xl" />
-                            info@cardhub.com</p>
+                            carcareinspection@gmail.com</p>
                     </div>
                 </div>
 
