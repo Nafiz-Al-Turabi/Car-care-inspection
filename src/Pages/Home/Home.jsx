@@ -7,13 +7,19 @@ import WhyChooseUs from '../../Components/home/WhyChooseUs';
 import { useLocation, useNavigate, useOutletContext } from 'react-router-dom';
 
 const Home = () => {
+    const location = useLocation();
     const [values,setValue] = useState(false)
     const {isFocus} = useOutletContext()
 
+    console.log(isFocus,"tttttttttttssssss-")
+
+    const navigate = useNavigate();
+
     const handleScrollToHero = () => {
+        
         setValue(false); 
         setTimeout(() => {
-            setValue(true);
+            setValue(isFocus);
         }, 0); 
     };
     
