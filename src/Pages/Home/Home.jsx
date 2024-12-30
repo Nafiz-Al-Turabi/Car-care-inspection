@@ -7,20 +7,29 @@ import WhyChooseUs from '../../Components/home/WhyChooseUs';
 import { useLocation, useNavigate, useOutletContext } from 'react-router-dom';
 
 const Home = () => {
-    const [values,setValue] = useState(false)
-    const {isFocus} = useOutletContext()
+    const [values, setValue] = useState(false)
+    const { isFocus } = useOutletContext()
+    const location = useLocation();
 
+    useEffect(() => {
+        if (location.hash) {
+            const element = document.querySelector(location.hash);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+    }, [location]);
     const handleScrollToHero = () => {
-        setValue(false); 
+        setValue(false);
         setTimeout(() => {
             setValue(true);
-        }, 0); 
+        }, 0);
     };
-    
+
     return (
         <div>
             <section id="hero">
-                <Hero values={values} isFocus={isFocus}  /> 
+                <Hero values={values} isFocus={isFocus} />
             </section>
             <section id="why-choose-us">
                 <WhyChooseUs />
@@ -29,10 +38,10 @@ const Home = () => {
                 <GettingStart handleScrollToHero={handleScrollToHero} />
             </section>
             <section id="pricing">
-                <Pricing handleScrollToHero={handleScrollToHero}  />
+                <Pricing handleScrollToHero={handleScrollToHero} />
             </section>
             <section id="contact">
-                <Contact   />
+                <Contact />
             </section>
         </div>
     );
