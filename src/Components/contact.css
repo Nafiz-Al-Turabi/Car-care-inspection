@@ -1,0 +1,16 @@
+.slick-dots{
+    bottom: -50px !important;
+}
+.slick-dots li.slick-active button:before{
+    color:#90ee90;
+}
+.slick-dots li button:before{
+    font-size: 12px !important;
+}
+
+
+@media screen and (max-width: 768px) {
+    .slick-dots {
+        bottom: -35px !important;
+    }
+}
