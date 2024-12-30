@@ -1,5 +1,6 @@
 .slick-dots{
     bottom: -50px !important;
+    left:0px !important;
 }
 .slick-dots li.slick-active button:before{
     color:#90ee90;
