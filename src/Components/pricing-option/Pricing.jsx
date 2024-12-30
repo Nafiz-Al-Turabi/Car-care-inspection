@@ -2,12 +2,8 @@ import { useForm } from "react-hook-form";
 import { MdCheckCircle } from "react-icons/md";
 import { useNavigate } from "react-router-dom";
 
-const Pricing = () => {
-    const navigate = useNavigate();
+const Pricing = ({handleScrollToHero}) => {
 
-    const handleScrollToHero = () => {
-        navigate('#hero');
-    };
     const { register, handleSubmit, formState: { errors } } = useForm();
 
     const onSubmit = (data) => {
@@ -97,7 +93,7 @@ const Pricing = () => {
                     ))}
                 </div>
                 <div className="mt-[50px] text-center">
-                    <button onClick={handleScrollToHero} className="text-green-500 btn bg-white px-[20px] hover:bg-zinc-100 duration-300 ease-in-out py-[12px] rounded-[8px] font-[600]">
+                    <button onClick={ () => handleScrollToHero(true) } className="text-green-500 btn bg-white px-[20px] hover:bg-zinc-100 duration-300 ease-in-out py-[12px] rounded-[8px] font-[600]">
                         Check my vehicle now
                     </button>
                 </div>

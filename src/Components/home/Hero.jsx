@@ -4,7 +4,10 @@ import MarqueText from '../hero/MarqueText'
 import ReportForm from '../hero/ReportForm'
 
 
-const Hero = () => {
+const Hero = ({values}) => {
+
+
+
     return (
         <div className='overflow-hidden relative w-full  bg-cover bg-top md:bg-bottom ' style={{ backgroundImage: `url(${heroBg})` }}>
             <div className='max-w-[1320px] mx-4 xl:mx-auto pt-36'>
@@ -15,7 +18,7 @@ const Hero = () => {
                         <p className='text-slate-50'>Your Car Inspection Report is just a click away!</p>
                     </div>
                     <div className='w-full flex justify-start'>
-                        <ReportForm />
+                        <ReportForm values = {values} />
                     </div>
                 </div>
             </div>

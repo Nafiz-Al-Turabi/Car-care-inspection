@@ -3,13 +3,8 @@ import logo1 from "../../assets/images/getting1.png"
 import logo2 from "../../assets/images/getting2.png"
 import logo3 from "../../assets/images/getting3.png"
 
-const GettingStart = () => {
+const GettingStart = ({handleScrollToHero}) => {
 
-    const navigate = useNavigate();
-
-    const handleScrollToHero = () => {
-        navigate('#hero');
-    };
 
     return(
         <div className="border-t border-[#EDEDED] py-[50px] bg-[#fafafa]">
@@ -38,7 +33,7 @@ const GettingStart = () => {
                         </div>
                     </div>
                     <div className="mt-[50px] text-center">
-                       <button onClick={handleScrollToHero} className="text-white btn bg-gradient px-[20px] py-[12px] rounded-[8px] font-[600] hover:border-black border">Check my vehicle now</button>
+                       <button onClick={ () => handleScrollToHero(true) } className="text-white btn bg-gradient px-[20px] py-[12px] rounded-[8px] font-[600] hover:border-black border">Check my vehicle now</button>
                     </div>
             </div>
         </div>

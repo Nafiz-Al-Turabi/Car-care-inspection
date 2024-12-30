@@ -1,13 +1,14 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import Hero from '../../Components/home/Hero';
 import GettingStart from '../../Components/getting-start/GettingStart';
 import Pricing from '../../Components/pricing-option/Pricing';
 import Contact from '../../Components/Contact';
 import WhyChooseUs from '../../Components/home/WhyChooseUs';
-import { useLocation } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 
 const Home = () => {
     const location = useLocation();
+    const [values,setValue] = useState(false)
 
     useEffect(() => {
         if (location.hash) {
@@ -17,23 +18,32 @@ const Home = () => {
             }
         }
     }, [location]);
+
+    const navigate = useNavigate();
+
+    const handleScrollToHero = () => {
+        setValue(false); 
+        setTimeout(() => {
+            setValue(true);
+        }, 0); 
+    };
     
     return (
         <div>
             <section id="hero">
-                <Hero /> 
+                <Hero values = {values} /> 
             </section>
             <section id="why-choose-us">
                 <WhyChooseUs />
             </section>
             <section id="getting-start">
-                <GettingStart />
+                <GettingStart handleScrollToHero={handleScrollToHero} />
             </section>
             <section id="pricing">
-                <Pricing />
+                <Pricing handleScrollToHero={handleScrollToHero}  />
             </section>
             <section id="contact">
-                <Contact />
+                <Contact   />
             </section>
         </div>
     );
