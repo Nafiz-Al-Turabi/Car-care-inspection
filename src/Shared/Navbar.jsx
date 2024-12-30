@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
+import logo from './../assets/images/logo.svg'
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -32,8 +33,9 @@ const Navbar = () => {
                     className="block md:hidden "
                 >
                     <img
-                    src="https://globalinspectionhub.com/assets-global-v/img/logo.svg"
+                    src={logo}
                     alt="Logo"
+                    className='w-28'
                     />
                 </a>
                 <Link
@@ -74,8 +76,9 @@ const Navbar = () => {
                     className="hidden md:block order-3"
                 >
                     <img
-                    src="https://globalinspectionhub.com/assets-global-v/img/logo.svg"
+                    src={logo}
                     alt="Logo"
+                    className='w-28'
                     />
                 </a>
                 <div
