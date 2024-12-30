@@ -11,11 +11,11 @@ const Footer = ({handleScrollToHero}) => {
             <div className="max-w-[1320px] mx-auto px-4 2xl:px-0">
                 <div className="flex flex-col md:flex-row justify-between">
                     {/* Logo and Main Text */}
-                    <div className="mb-4 md:mb-0">
+                    <div className="mb-4 md:mb-0 ">
                         <img
                             src={footerLogo}
                             alt="Global Inspection Hub Logo"
-                            className="h-12 mb-6"
+                            className="h-12 mb-6  scale-x-[-1]"
                         />
                         <p className="text-base md:w-[40ch] mb-4">Empowering you to make smarter, safer vehicle purchases.</p>
                         <button onClick={handleScrollToHero}
