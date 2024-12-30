@@ -29,12 +29,12 @@ const ReportForm = ({ values }) => {
                     <div className="mt-4 flex flex-col gap-4">
                         <div className="">
                             <div className="form-group ">
-                                {/* <input   ref={emailInputRef} className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full outline-none" required="" name="email" placeholder="Your Email" type="email" id="email"
+                                {/* <input   ref={emailInputRef} className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full outline-none focus:border-green-400" required="" name="email" placeholder="Your Email" type="email" id="email"
                             
                             /> */}
                                 <input
                                     ref={emailInputRef} // Attach the ref to the input
-                                    className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full outline-none"
+                                    className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full outline-none focus:border-green-400"
                                     required
                                     name="email"
                                     placeholder="Your Email"
@@ -49,7 +49,7 @@ const ReportForm = ({ values }) => {
                         </div>
                         <div className="">
                             <div className="form-group ">
-                                <input className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full  outline-none" required="" name="name" placeholder="Your Name" type="text" id="name"
+                                <input className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full  outline-none focus:border-green-400" required="" name="name" placeholder="Your Name" type="text" id="name"
                                     {...register('name', { required: 'name is required' })}
                                 />
                             </div>
@@ -59,7 +59,7 @@ const ReportForm = ({ values }) => {
                         </div>
                         <div className="">
                             <div className="form-group ">
-                                <input className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full  outline-none" required="" name="verification_number" placeholder="Vin Number" type="text" id="verification_number"
+                                <input className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full  outline-none focus:border-green-400" required="" name="verification_number" placeholder="Vin Number" type="text" id="verification_number"
                                     {...register('vin_number', { required: 'Vin number is required' })}
                                 />
                             </div>
@@ -69,7 +69,7 @@ const ReportForm = ({ values }) => {
                         </div>
                         <div className="">
                             <div className="form-group ">
-                                <select name="package_id" required="" id="package_id" className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full  outline-none"
+                                <select name="package_id" required="" id="package_id" className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full  outline-none focus:border-green-400"
                                     {...register('package_id', { required: 'This field is required' })}
                                 >
                                     <option value="">Please Select</option>
