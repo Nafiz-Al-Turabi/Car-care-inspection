@@ -4,7 +4,7 @@ import footerLogo from './../assets/images/f-logo.svg'
 import { MdMail } from "react-icons/md";
 import { Link, useNavigate } from "react-router-dom";
 
-const Footer = ({ onScrollToForm }) => {
+const Footer = () => {
     const navigate = useNavigate();
     
         const handleScrollToHero = () => {
