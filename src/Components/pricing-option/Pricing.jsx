@@ -47,7 +47,7 @@ const Pricing = ({handleScrollToHero}) => {
             title: 'GOLD',
             price: '$78.00',
             features: [
-                "1 vehicle report",
+                "3 vehicle report",
                 "DMV title history",
                 "Safety recall status",
                 "Vehicle specification",
