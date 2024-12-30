@@ -14,10 +14,10 @@ import "./contact.css"
 const testimonials = [
     {
         id: 1,
-        name: "Nafiz AL Turabi",
+        name: "Nafiz Al Turabi",
         rating: 5,
         review: "Amazing service! The process was smooth, and I love my new car. Highly recommended!",
-        profileImage: "https://i.ibb.co.com/FqSP6CP/unnamed.jpg",
+        profileImage: "https://i.ibb.co.com/cYfB1gj/converted-98cfa563-2e27-481e-8658-734067101045.jpg",
     },
     {
         id: 2,
