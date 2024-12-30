@@ -1,6 +1,10 @@
-import React from "react";
+import React, { useEffect } from "react";
 
 const TermsAndConditions = () => {
+
+    useEffect(() => {
+        window.scrollTo(0, 0)
+    }, [])
     return (
         <div className="min-h-screen pt-32 pb-20">
             <div className="max-w-[1320px] mx-auto text-justify md:text-left bg-white px-4 2xl:px-0">

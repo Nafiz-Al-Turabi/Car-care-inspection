@@ -5,8 +5,6 @@ import ReportForm from '../hero/ReportForm'
 
 
 const Hero = () => {
-
-    
     return (
         <div className='overflow-hidden relative w-full  bg-cover bg-top md:bg-bottom ' style={{ backgroundImage: `url(${heroBg})` }}>
             <div className='max-w-[1320px] mx-4 xl:mx-auto pt-36'>

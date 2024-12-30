@@ -1,6 +1,10 @@
-import React from "react";
+import React, { useEffect } from "react";
 
 const PrivacyPolicy = () => {
+    useEffect(() => {
+        window.scrollTo(0, 0)
+    }, [])
+    
     return (
         <div className="min-h-screen px-6 pt-32 pb-20">
             <div className="max-w-[1320px] mx-auto bg-white 2xl:px-0">

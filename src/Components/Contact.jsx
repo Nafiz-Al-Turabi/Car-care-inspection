@@ -1,13 +1,8 @@
 import React from "react";
 import { useForm } from "react-hook-form";
 import contactImage from "./../assets/images/Contact.png";
-import bgImage from "./../assets/images/contact.svg";
-
 import { MdOutlineArrowBackIos } from "react-icons/md";
 import { MdOutlineArrowForwardIos } from "react-icons/md";
-
-
-
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -242,8 +237,8 @@ const Contact = () => {
                     </h2>
                     <Slider {...settings} className="px-7">
                         {testimonials.map(({ id, name, rating, review, profileImage }) => (
-                            <div key={id} className="">
-                                <div  className="p-6 md:p-3 lg:p-6 bg-white  rounded-lg text-center   mx-3 ">
+                            <div key={id} className="py-4">
+                                <div  className="px-6 md:p-3 lg:p-4 bg-white shadow-md  rounded-lg text-center   mx-3 ">
                                 <div className="flex justify-center mb-4 ">
                                     <img
                                         src={profileImage}
