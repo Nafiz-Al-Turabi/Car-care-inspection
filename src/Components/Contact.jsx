@@ -122,7 +122,7 @@ const Contact = () => {
             },
           },
           {
-            breakpoint: 768,
+            breakpoint: 767,
             settings: {
               slidesToShow: 1,
               dots: false,
@@ -235,7 +235,7 @@ const Contact = () => {
 
 
                 {/* will slider */}
-                <div className="bg-zinc-50  pt-[50px] md:pb-[100px] pb-[70px] mt-[50px]">
+                <div className="bg-zinc-50  pt-[50px] md:pb-[100px] pb-[50px] mt-[50px]">
                     <div className="max-w-[1320px] mx-auto px-4 2xl:px-0">
                     <h2 className="text-3xl font-bold text-center text-black mb-8">
                         What Our Customers Say
@@ -243,7 +243,7 @@ const Contact = () => {
                     <Slider {...settings} className="px-7">
                         {testimonials.map(({ id, name, rating, review, profileImage }) => (
                             <div key={id} className="">
-                                <div  className="p-6 bg-white  rounded-lg text-center   mx-3 ">
+                                <div  className="p-6 md:p-3 lg:p-6 bg-white  rounded-lg text-center   mx-3 ">
                                 <div className="flex justify-center mb-4 ">
                                     <img
                                         src={profileImage}
