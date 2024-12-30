@@ -2,8 +2,14 @@ import React from "react";
 import cardsImage from './../assets/images/cards.svg'
 import footerLogo from './../assets/images/f-logo.svg'
 import { MdMail } from "react-icons/md";
+import { Link, useNavigate } from "react-router-dom";
 
-const Footer = () => {
+const Footer = ({ onScrollToForm }) => {
+    const navigate = useNavigate();
+    
+        const handleScrollToHero = () => {
+            navigate('#hero');
+        };
     return (
         <footer className="bg-gradient text-white pt-[50px] pb-5">
             <div className="max-w-[1320px] mx-auto px-4 2xl:px-0">
@@ -16,7 +22,8 @@ const Footer = () => {
                             className="h-12 mb-6"
                         />
                         <p className="text-base md:w-[40ch] mb-4">Empowering you to make smarter, safer vehicle purchases.</p>
-                        <button className="mt-2 bg-white text-green-500 px-4 py-2.5 font-bold rounded-md shadow hover:bg-gray-200">
+                        <button onClick={handleScrollToHero}
+                            className="mt-2 bg-white text-green-500 px-4 py-2.5 font-bold rounded-md shadow hover:bg-gray-200">
                             Check my vehicle now
                         </button>
                     </div>
@@ -38,12 +45,12 @@ const Footer = () => {
                     </div>
 
                     <div className=" flex flex-col  text-center md:flex-row space-y-5 md:space-y-0 md:space-x-10 text-base font-bold mt-2 md:mt-0 ">
-                        <a href="/privacy-policy" className="hover:underline">
+                        <Link to="/privacyPolicy" className="hover:underline">
                             Privacy Policy
-                        </a>
-                        <a href="/terms-and-conditions" className="hover:underline">
+                        </Link>
+                        <Link to="/termsAndConditions" className="hover:underline">
                             Terms and Conditions
-                        </a>
+                        </Link>
                     </div>
 
                     <div className="flex space-x-4 mt-2 md:mt-0">

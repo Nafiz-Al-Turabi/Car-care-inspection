@@ -26,12 +26,12 @@ const ReportForm = () => {
                     </div>
                     <div className="">
                         <div className="form-group ">
-                            <input className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full  outline-none" required="" name="phone" placeholder="Your Phone" type="text" id="phone"
-                            {...register('phone', { required: 'Phone is required' })}
+                            <input className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full  outline-none" required="" name="name" placeholder="Your Name" type="text" id="name"
+                            {...register('name', { required: 'name is required' })}
                             />
                         </div>
-                        {errors.phone && (
-                            <p className="text-red-500 text-xs ml-1 mt-1">{errors.phone.message}</p>
+                        {errors.name && (
+                            <p className="text-red-500 text-xs ml-1 mt-1">{errors.name.message}</p>
                         )}
                     </div>
                     <div className="">

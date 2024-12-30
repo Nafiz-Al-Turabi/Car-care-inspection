@@ -16,11 +16,11 @@ export const router = createBrowserRouter([
                 element: <Home />
             },
             {
-                path: '/privacy-policy',
+                path: '/privacyPolicy',
                 element: <PrivacyPolicy />
             },
             {
-                path: '/terms-and-conditions',
+                path: '/termsAndConditions',
                 element: <TermsAndConditions />
             }
         ]

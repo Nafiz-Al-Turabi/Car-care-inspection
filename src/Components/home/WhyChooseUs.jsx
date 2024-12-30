@@ -33,11 +33,6 @@ const WhyChooseUs = () => {
                         <p className="text-[16px] text-center">Uncover stolen or altered VINs.</p>
                     </div>
                 </div>
-                <div className="mt-[50px] text-center">
-                    <a href="">
-                    <button className="text-white btn bg-gradient px-[20px] py-[12px] rounded-[8px] font-[600]">Check my vehicle now</button>
-                    </a>
-                </div>
         </div>
     </div>
   )

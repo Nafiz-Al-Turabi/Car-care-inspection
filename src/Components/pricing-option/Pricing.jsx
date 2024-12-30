@@ -1,7 +1,13 @@
 import { useForm } from "react-hook-form";
 import { MdCheckCircle } from "react-icons/md";
+import { useNavigate } from "react-router-dom";
 
 const Pricing = () => {
+    const navigate = useNavigate();
+
+    const handleScrollToHero = () => {
+        navigate('#hero');
+    };
     const { register, handleSubmit, formState: { errors } } = useForm();
 
     const onSubmit = (data) => {
@@ -65,7 +71,7 @@ const Pricing = () => {
                 <div className="text-center mb-[40px]">
                     <h1 className="text-white lg:text-[55px] md:text-[46px] text-[32px] font-[700]">Pricing Options for Every Need</h1>
                 </div>
-                <div className="md:grid md:grid-cols-3 gap-6">
+                <div className="grid grid-cols-1 md:grid md:grid-cols-3 gap-6">
                     {pricingOptions.map((option, index) => (
                         <div key={index} className={`rounded-[15px] ${option.buttonClass === 'bg-gradient text-white' ? 'bg-white text-black' : 'text-white bg-white/10'} lg:p-[50px] md:p-[20px] p-[24px] border border-[#fff]`}>
                             <div className="mb-[16px]">
@@ -91,11 +97,9 @@ const Pricing = () => {
                     ))}
                 </div>
                 <div className="mt-[50px] text-center">
-                    <a href="">
-                        <button className="text-green-500 btn bg-white px-[20px] hover:bg-zinc-100 duration-300 ease-in-out py-[12px] rounded-[8px] font-[600]">
-                            Check my vehicle now
-                        </button>
-                    </a>
+                    <button onClick={handleScrollToHero} className="text-green-500 btn bg-white px-[20px] hover:bg-zinc-100 duration-300 ease-in-out py-[12px] rounded-[8px] font-[600]">
+                        Check my vehicle now
+                    </button>
                 </div>
 
                 <form className="bg-white rounded-xl p-8 mx-auto shadow-lg mt-[50px]" onSubmit={handleSubmit(onSubmit)}>
