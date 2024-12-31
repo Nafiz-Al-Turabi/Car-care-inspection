@@ -13,7 +13,7 @@ const Pricing = ({handleScrollToHero}) => {
     const pricingOptions = [
         {
             title: 'BASIC',
-            price: '$45.00',
+            price: '$44.99',
             features: [
                 "1 vehicle report",
                 "DMV title history",
@@ -29,7 +29,7 @@ const Pricing = ({handleScrollToHero}) => {
         },
         {
             title: 'SILVER',
-            price: '$65.00',
+            price: '$64.99',
             features: [
                 "2 vehicle report",
                 "DMV title history",
@@ -45,7 +45,7 @@ const Pricing = ({handleScrollToHero}) => {
         },
         {
             title: 'GOLD',
-            price: '$78.00',
+            price: '$77.99',
             features: [
                 "3 vehicle report",
                 "DMV title history",
@@ -83,11 +83,11 @@ const Pricing = ({handleScrollToHero}) => {
                                 ))}
                             </ul>
                             <div>
-                                <a href="">
-                                    <button className={`text-green-500 btn ${option.buttonClass} px-[20px] py-[12px] rounded-[8px] w-full font-[600]`}>
+                                {/* <a href=""> */}
+                                    <button onClick={ () => handleScrollToHero(true) } className={`text-green-500 btn ${option.buttonClass} px-[20px] py-[12px] rounded-[8px] w-full font-[600]`}>
                                         {option.buttonText}
                                     </button>
-                                </a>
+                                {/* </a> */}
                             </div>
                         </div>
                     ))}
@@ -117,40 +117,48 @@ const Pricing = ({handleScrollToHero}) => {
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-                        <input
-                            type="email"
-                            placeholder="Your Email"
-                            className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
-                            {...register('email', { required: 'Email is required' })}
-                        />
-                        {errors.email && <span className="text-red-500">{errors.email.message}</span>}
+                        <div className="flex flex-col gap-2">
+                            <input
+                                type="email"
+                                placeholder="Your Email"
+                                className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+                                {...register('email', { required: 'Email is required' })}
+                                />
+                            {errors.email && <span className="text-red-500 ml-2 text-sm">{errors.email.message}</span>}
+                        </div>
 
-                        <input
-                            type="tel"
-                            placeholder="Your Phone"
-                            className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
-                            {...register('phone', { required: 'Phone number is required' })}
-                        />
-                        {errors.phone && <span className="text-red-500">{errors.phone.message}</span>}
+                        <div className="flex flex-col gap-2">
+                            <input
+                                type="text"
+                                placeholder="Your Name"
+                                className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+                                {...register('name', { required: 'Name is required' })}
+                                />
+                            {errors.name && <span className="text-red-500 ml-2 text-sm">{errors.name.message}</span>}
+                        </div>
 
-                        <input
-                            type="text"
-                            placeholder="Vin Number"
-                            className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
-                            {...register('vin', { required: 'VIN number is required' })}
-                        />
-                        {errors.vin && <span className="text-red-500">{errors.vin.message}</span>}
+                        <div className="flex flex-col gap-2">
+                            <input
+                                type="text"
+                                placeholder="Vin Number"
+                                className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+                                {...register('vin', { required: 'VIN number is required' })}
+                                />
+                            {errors.vin && <span className="text-red-500 ml-2 text-sm">{errors.vin.message}</span>}
+                        </div>
 
-                        <select
-                            className="custom-select rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500 text-gray-500"
-                            {...register('package', { required: 'Please select a package' })}
-                        >
-                            <option value="">Please Select</option>
-                            <option value="personal">BASIC $45</option>
-                            <option value="business">SILVER $65</option>
-                            <option value="dealer">GOLD $78</option>
-                        </select>
-                        {errors.package && <span className="text-red-500">{errors.package.message}</span>}
+                        <div className="flex flex-col gap-2">
+                            <select
+                                className="custom-select rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500 text-gray-500"
+                                {...register('package', { required: 'Please select a package' })}
+                                >
+                                <option value="">Please Select</option>
+                                <option value="personal">BASIC $45</option>
+                                <option value="business">SILVER $65</option>
+                                <option value="dealer">GOLD $78</option>
+                            </select>
+                            {errors.package && <span className="text-red-500 ml-2 text-sm">{errors.package.message}</span>}
+                        </div>
                     </div>
                 </form>
             </div>

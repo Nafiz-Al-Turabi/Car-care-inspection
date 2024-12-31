@@ -8,6 +8,7 @@ import { useLocation, useNavigate, useOutletContext } from 'react-router-dom';
 
 const Home = () => {
     const [values, setValue] = useState(false)
+    const [selectedPrice, setSelectedPrice] = useState(null);
     const { isFocus } = useOutletContext()
     const location = useLocation();
 
@@ -19,7 +20,9 @@ const Home = () => {
             }
         }
     }, [location]);
-    const handleScrollToHero = () => {
+    const handleScrollToHero = (price) => {
+        console.log('price', price)
+        setSelectedPrice(price);
         setValue(false);
         setTimeout(() => {
             setValue(true);
@@ -29,7 +32,7 @@ const Home = () => {
     return (
         <div>
             <section id="hero">
-                <Hero values={values} isFocus={isFocus} />
+                <Hero values={values} selectedPrice={selectedPrice} isFocus={isFocus} />
             </section>
             <section id="why-choose-us">
                 <WhyChooseUs />

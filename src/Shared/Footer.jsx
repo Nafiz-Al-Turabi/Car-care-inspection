@@ -1,6 +1,6 @@
 import React from "react";
 import cardsImage from './../assets/images/cards.svg'
-import footerLogo from './../assets/images/logo.svg'
+import footerLogo from './../assets/images/carcare-logo.png'
 import { MdMail } from "react-icons/md";
 import { Link, useNavigate } from "react-router-dom";
 
@@ -15,7 +15,7 @@ const Footer = ({handleScrollToHero}) => {
                         <img
                             src={footerLogo}
                             alt="Global Inspection Hub Logo"
-                            className="h-12 mb-6"
+                            className="w-20 h-20 mb-6"
                         />
                         <p className="text-base md:w-[40ch] mb-4">Empowering you to make smarter, safer vehicle purchases.</p>
                         <button onClick={handleScrollToHero}

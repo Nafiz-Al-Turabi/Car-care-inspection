@@ -2,9 +2,10 @@ import React from 'react'
 import heroBg from '../../assets/images/bg-car.jpg'
 import MarqueText from '../hero/MarqueText'
 import ReportForm from '../hero/ReportForm'
+import { PayPalScriptProvider } from '@paypal/react-paypal-js'
 
 
-const Hero = ({values,isFocus}) => {
+const Hero = ({ values, isFocus, selectedPrice }) => {
 
 
 
@@ -18,7 +19,14 @@ const Hero = ({values,isFocus}) => {
                         {/* <p className='text-slate-50'>Your Car Inspection Report is just a click away!</p> */}
                     </div>
                     <div className='w-full flex justify-start'>
-                        <ReportForm values = {values} isFocus = {isFocus} />
+                        <PayPalScriptProvider
+                                options={{
+                                    "client-id": "ARGvBvvoguYz-fgkjGdEIrcUMzZ5D1zCvEX7XAo4IsfaHnyPoIOpNMVwd66odWx-Sf5tErqxFFPUdmDL",
+                                    currency: "USD",
+                                }}
+                            >
+                            <ReportForm values = {values} isFocus = {isFocus} selectedPrice={selectedPrice} />
+                        </PayPalScriptProvider>
                     </div>
                 </div>
             </div>

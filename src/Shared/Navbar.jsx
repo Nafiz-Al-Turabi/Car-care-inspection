@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import logo from './../assets/images/logo.svg'
+import logo from './../assets/images/carcare-logo.png'
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -28,8 +28,8 @@ const toggleMenu = () => {
 };
 
   return (
-    <div className='absolute z-50 w-full'>
-        <div className="max-w-[1320px] mx-4 xl:mx-auto my-4">
+    <div className='absolute z-50 w-full md:bg-green-800/10 md:backdrop-blur-sm'>
+        <div className="max-w-[1320px] mx-4 xl:mx-auto">
             <nav>
                 <div className="flex justify-between items-center">
                 <a
@@ -39,7 +39,7 @@ const toggleMenu = () => {
                     <img
                     src={logo}
                     alt="Logo"
-                    className='w-28'
+                    className='w-20'
                     />
                 </a>
                 <Link
@@ -49,22 +49,22 @@ const toggleMenu = () => {
                     Contact us
                 </Link>
                 <ul className="hidden md:flex items-center gap-12">
-                    <li className="text-base font-semibold hover:text-green-700">
+                    <li className="text-zinc-900 text-base font-semibold hover:text-green-700">
                         <Link to="/#hero" className="nav-link">
                             Home
                         </Link>
                     </li>
-                    <li className="text-base font-semibold hover:text-green-700">
+                    <li className="text-zinc-900 text-base font-semibold hover:text-green-700">
                         <Link to="/#why-choose-us" className="nav-link">
                             About Us
                         </Link>
                     </li>
-                    <li className="text-base font-semibold hover:text-green-700">
+                    <li className="text-zinc-900 text-base font-semibold hover:text-green-700">
                         <Link to="/#getting-start" className="nav-link">
                             Services
                         </Link>
                     </li>
-                    <li className="text-base font-semibold hover:text-green-700">
+                    <li className="text-zinc-900 text-base font-semibold hover:text-green-700">
                         <Link to="/#pricing" className="nav-link">
                             Pricing
                         </Link>
@@ -82,7 +82,7 @@ const toggleMenu = () => {
                     <img
                     src={logo}
                     alt="Logo"
-                    className='w-28'
+                    className='w-20'
                     />
                 </a>
                 <div
