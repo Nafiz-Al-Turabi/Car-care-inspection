@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { MdCheckCircle } from "react-icons/md";
 import { useNavigate } from "react-router-dom";
@@ -5,8 +6,11 @@ import { useNavigate } from "react-router-dom";
 const Pricing = ({handleScrollToHero}) => {
 
     const { register, handleSubmit, formState: { errors } } = useForm();
+        const [price, setPrice] = useState(null);
 
     const onSubmit = (data) => {
+        const packagePrice = data.package_id === "1" ? 44.99 : data.package_id === "2" ? 64.99 : 77.99;
+        setPrice(packagePrice);
         console.log(data);
     };
 
@@ -153,9 +157,9 @@ const Pricing = ({handleScrollToHero}) => {
                                 {...register('package', { required: 'Please select a package' })}
                                 >
                                 <option value="">Please Select</option>
-                                <option value="personal">BASIC $45</option>
-                                <option value="business">SILVER $65</option>
-                                <option value="dealer">GOLD $78</option>
+                                <option value="1" data-value="44.99">BASIC $44.99</option>
+                                <option value="2" data-value="64.99">SILVER $64.99</option>
+                                <option value="3" data-value="77.99">GOLD $77.99</option>
                             </select>
                             {errors.package && <span className="text-red-500 ml-2 text-sm">{errors.package.message}</span>}
                         </div>

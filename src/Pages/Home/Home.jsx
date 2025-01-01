@@ -30,7 +30,7 @@ const Home = () => {
     };
 
     return (
-        <div>
+        <div className='overflow-x-hidden'>
             <section id="hero">
                 <Hero values={values} selectedPrice={selectedPrice} isFocus={isFocus} />
             </section>

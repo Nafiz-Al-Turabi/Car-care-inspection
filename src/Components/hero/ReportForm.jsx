@@ -15,7 +15,7 @@ const ReportForm = ({ values, isFocus, selectedPrice }) => {
     }, [values, isFocus]);
 
     const onSubmit = (data) => {
-        const packagePrice = data.package_id === "1" ? 45 : data.package_id === "2" ? 65 : 78;
+        const packagePrice = data.package_id === "1" ? 44.99 : data.package_id === "2" ? 64.99 : 77.99;
         setPrice(packagePrice);
         setShowPayPal(true);
     };
@@ -77,9 +77,9 @@ const ReportForm = ({ values, isFocus, selectedPrice }) => {
                                 {...register('package_id', { required: 'This field is required' })}
                             >
                                 <option value="">Please Select</option>
-                                <option value="1" data-value="45">BASIC $45</option>
-                                <option value="2" data-value="65">SILVER $65</option>
-                                <option value="3" data-value="78">GOLD $78</option>
+                                <option value="1" data-value="44.99">BASIC $44.99</option>
+                                <option value="2" data-value="64.99">SILVER $64.99</option>
+                                <option value="3" data-value="77.99">GOLD $77.99</option>
                             </select>
                             {errors.package_id && (
                                 <p className="text-red-500 text-xs ml-1 mt-1">{errors.package_id.message}</p>
@@ -98,7 +98,8 @@ const ReportForm = ({ values, isFocus, selectedPrice }) => {
             </form>
 
             {showPayPal && price && (
-                <div className="mt-4">
+                <div className="mt-4 flex flex-col gap-4">
+                    <p className='text-xs text-gray-500 font-semibold p-2 border rounded-xl bg-gray-100 text-center'>Pays for the report</p>
                     <h5 className="text-sm font-medium">Proceed to Payment:</h5>
                     <PayPalButtons
                         createOrder={(data, actions) => {

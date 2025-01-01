@@ -20,7 +20,7 @@ const MarqueText = () => {
                                     <span>Get your report now:</span>
                                 </div>
                                 <div className="text-wrapper ml-12">
-                                    <span><a href="mailto:carcareinspection@gmail.com">carcareinspection@gmail.com <img src="https://globalinspectionhub.com/assets-global-v/img/arrow.png" alt=""/></a></span>
+                                    <span><a href="mailto:info@carcareinspection.com">info@carcareinspection.com</a></span>
                                 </div>
                             </div>
                         ))}
