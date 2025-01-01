@@ -8,6 +8,13 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import "./contact.css"
 
+import image1 from '../assets/images/profile-img/1.webp';
+import image2 from '../assets/images/profile-img/2.jpg';
+import image3 from '../assets/images/profile-img/5.jpg';
+import image4 from '../assets/images/profile-img/4.jfif';
+import image5 from '../assets/images/profile-img/3.jpg';
+import image6 from '../assets/images/profile-img/6.jpg';
+
 
 
 
@@ -17,42 +24,42 @@ const testimonials = [
         name: "Nafiz Al Turabi",
         rating: 5,
         review: "Amazing service! The process was smooth, and I love my new car. Highly recommended!",
-        profileImage: "https://i.ibb.co.com/cYfB1gj/converted-98cfa563-2e27-481e-8658-734067101045.jpg",
+        profileImage: image1,
     },
     {
         id: 2,
         name: "Jane Smith",
         rating: 5,
         review: "Great selection of cars and excellent customer support. I couldn't be happier!",
-        profileImage: "https://i.ibb.co.com/P1x2P0S/agent3.png",
+        profileImage: image2,
     },
     {
         id: 3,
         name: "Michael Johnson",
         rating: 5,
         review: "Fantastic experience from start to finish. They made buying a car so easy!",
-        profileImage: "https://i.ibb.co.com/W5bCbfR/agent1.png",
+        profileImage: image3,
     },
     {
         id: 4,
-        name: "Emily Davis",
+        name: "Davis Son",
         rating: 5,
         review: "Top-notch service! The staff was friendly, and I got the best deal on my car.",
-        profileImage: "https://i.ibb.co.com/86qGByg/agent4.png",
+        profileImage: image4,
     },
     {
         id: 5,
         name: "David Wilson",
         rating: 5,
         review: "Quick and hassle-free. They really know how to take care of their customers.",
-        profileImage: "https://i.ibb.co.com/cLNJ0xR/converted-b539af53-086d-47b9-9dcd-7789a6bda741.jpg",
+        profileImage: image6,
     },
     {
         id: 6,
         name: "Sarah Brown",
         rating: 5,
         review: "I’m absolutely thrilled with my  car. Great quality and amazing support throughout!",
-        profileImage: "https://i.ibb.co.com/HgsM0Rr/agent2.png"
+        profileImage: image5
     },
 ];
 
@@ -244,7 +251,7 @@ const Contact = () => {
                                     <img
                                         src={profileImage}
                                         alt={name}
-                                        className="w-16 h-16 rounded-full border border-[#90ee90]"
+                                        className="w-16 h-16 rounded-full border border-[#90ee90] object-cover"
                                     />
                                 </div>
                                 <h3 className="text-xl font-semibold text-gray-800">{name}</h3>
