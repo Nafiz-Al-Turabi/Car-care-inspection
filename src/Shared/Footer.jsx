@@ -16,7 +16,6 @@ const Footer = ({handleScrollToHero}) => {
                             src={footerLogo}
                             alt="Global Inspection Hub Logo"
                             className="w-20 h-20 mb-6"
-                            className="h-12 mb-6  scale-x-[1]"
                         />
                         <p className="text-base md:w-[40ch] mb-4">Empowering you to make smarter, safer vehicle purchases.</p>
                         <button onClick={handleScrollToHero}
