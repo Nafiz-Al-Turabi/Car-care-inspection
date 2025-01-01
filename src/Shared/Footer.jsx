@@ -15,7 +15,7 @@ const Footer = ({handleScrollToHero}) => {
                         <img
                             src={footerLogo}
                             alt="Global Inspection Hub Logo"
-                            className="h-12 mb-6  scale-x-[-1]"
+                            className="h-12 mb-6  scale-x-[1]"
                         />
                         <p className="text-base md:w-[40ch] mb-4">Empowering you to make smarter, safer vehicle purchases.</p>
                         <button onClick={handleScrollToHero}
@@ -29,7 +29,7 @@ const Footer = ({handleScrollToHero}) => {
                         <h3 className="font-semibold text-xl">Contact Us</h3>
                         <p className="flex items-center gap-1 font-bold">
                             <MdMail className="text-xl" />
-                            carcareinspection@gmail.com</p>
+                            info@cardhub.com</p>
                     </div>
                 </div>
 
