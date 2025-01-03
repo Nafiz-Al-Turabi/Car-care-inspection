@@ -37,7 +37,7 @@ const Footer = ({handleScrollToHero}) => {
                 {/* Bottom Section */}
                 <div className="flex flex-col md:flex-row justify-between space-y-5 md:space-y-0 items-center mt-[50px]">
                     <div className="text-base font-semibold">
-                        &copy; 2024 Global Inspection Hub. All rights reserved.
+                        &copy; 2025 Car Care Inspection. All rights reserved.
                     </div>
 
                     <div className=" flex flex-col  text-center md:flex-row space-y-5 md:space-y-0 md:space-x-10 text-base font-bold mt-2 md:mt-0 ">

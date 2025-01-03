@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { useForm } from "react-hook-form";
 import contactImage from "./../assets/images/Contact.png";
 import { MdOutlineArrowBackIos } from "react-icons/md";
@@ -16,6 +16,8 @@ import image5 from '../assets/images/profile-img/3.jpg';
 import image6 from '../assets/images/profile-img/6.jpg';
 
 
+import emailjs from 'emailjs-com';
+import { FaRegCheckCircle } from "react-icons/fa";
 
 
 const testimonials = [
@@ -90,14 +92,27 @@ const PrevArrow = ({ onClick }) => {
 
 
 const Contact = () => {
-    const {
-        register,
-        handleSubmit,
-        formState: { errors },
-    } = useForm();
+    const { register, handleSubmit, formState: { errors }, } = useForm();
+
+    const [mailSuccess, setMailSucces] = useState('');
+    const [loading, setLoading] = useState(false);
 
     const onSubmit = (data) => {
         console.log("Form Data:", data);
+        setLoading(true);
+        emailjs.send(
+            'service_qdy4jve', // Replace with your EmailJS Service ID
+            'template_8jn8t9g', // Replace with your EmailJS Template ID
+            data,
+            'zwBhqFLkg41DjCXAa' // Replace with your EmailJS Public Key
+        ).then((response) => {
+            console.log('Email sent successfully:', response);
+            setMailSucces(response.status)
+            setLoading(false);
+        }).catch((error) => {
+            console.error('Failed to send email:', error);
+            setLoading(false);
+        });
     };
 
     const renderStars = (rating) => {
@@ -229,8 +244,13 @@ const Contact = () => {
                                 type="submit"
                                 className="w-32 bg-gradient border hover:border-black text-white font-semibold py-3 rounded-lg shadow hover:bg-blue-700 transition duration-200"
                             >
-                                Submit
+                                {loading ? 'Submitting...' : 'Submit'}
                             </button>
+                            {mailSuccess === 200 && (
+                                <div className='border p-2 rounded-xl w-fit shadow-md'>
+                                    <p className='text-3xl font-semibold text-center flex items-center gap-2 text-green-500'><span><FaRegCheckCircle className="" /></span> Message has successfully sent </p>
+                                </div>
+                            )}
                         </form>
                     </div>
                 </div>
