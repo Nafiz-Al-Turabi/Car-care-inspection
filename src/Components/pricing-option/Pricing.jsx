@@ -202,7 +202,7 @@ const Pricing = ({handleScrollToHero}) => {
                                     type="submit"
                                     className="bg-gradient font-bold border hover:border-black text-white px-6 py-3 rounded-lg transition-colors text-base mt-4 md:mt-0"
                                 >
-                                    Check Now
+                                    {loading ? 'Checking...' : 'Check Now'}
                                 </button>
                             </div>
                         </div>
