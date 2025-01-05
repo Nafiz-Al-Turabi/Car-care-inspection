@@ -9,7 +9,7 @@ const Footer = ({handleScrollToHero}) => {
     return (
         <footer className="bg-gradient text-white pt-[50px] pb-5">
             <div className="max-w-[1320px] mx-auto px-4 2xl:px-0">
-                <div className="flex flex-col md:flex-row justify-between">
+                <div className="flex flex-col md:flex-row justify-between gap-4 md:gap-0">
                     {/* Logo and Main Text */}
                     <div className="mb-4 md:mb-0 ">
                         <img
@@ -25,11 +25,11 @@ const Footer = ({handleScrollToHero}) => {
                     </div>
 
                     {/* Contact Information */}
-                    <div className="mb-4 md:mb-0 text-left space-y-6">
+                    <div className="mb-4 md:mb-0 text-left space-y-2">
                         <h3 className="font-semibold text-xl">Contact Us</h3>
                         <p className="flex items-center gap-1 font-bold">
                             <MdMail className="text-xl" />
-                            info@cardhub.com</p>
+                            info@carcareinspection.com</p>
                     </div>
                 </div>
 
@@ -37,7 +37,7 @@ const Footer = ({handleScrollToHero}) => {
                 {/* Bottom Section */}
                 <div className="flex flex-col md:flex-row justify-between space-y-5 md:space-y-0 items-center mt-[50px]">
                     <div className="text-base font-semibold">
-                        &copy; 2024 Global Inspection Hub. All rights reserved.
+                        &copy; 2025 Car Care Inspection. All rights reserved.
                     </div>
 
                     <div className=" flex flex-col  text-center md:flex-row space-y-5 md:space-y-0 md:space-x-10 text-base font-bold mt-2 md:mt-0 ">

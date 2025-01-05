@@ -123,6 +123,11 @@ const TermsAndConditions = () => {
                     submit to the exclusive jurisdiction of the courts in that State or
                     location.
                 </p>
+                
+                <h2 className="text-3xl font-semibold text-gray-800 mb-4">Refund Policy</h2>
+                <p className="text-gray-600 mb-6">
+                    All payments are non-refundable.
+                </p>
 
                 <h2 className="text-3xl font-semibold text-gray-800 mb-4">Contact Us</h2>
                 <p className="text-gray-600">

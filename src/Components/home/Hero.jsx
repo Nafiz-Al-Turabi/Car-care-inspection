@@ -21,7 +21,7 @@ const Hero = ({ values, isFocus, selectedPrice }) => {
                     <div className='w-full flex justify-start'>
                         <PayPalScriptProvider
                                 options={{
-                                    "client-id": "ARGvBvvoguYz-fgkjGdEIrcUMzZ5D1zCvEX7XAo4IsfaHnyPoIOpNMVwd66odWx-Sf5tErqxFFPUdmDL",
+                                    "client-id": "AWjupKGA-YfZQhoFQ9d1WBCUlh-HEDEx51NsMhk3KaAcAy3cqF0fyCp5aRCjZAQvlGzZfWCiIg15cFhk",
                                     currency: "USD",
                                 }}
                             >
