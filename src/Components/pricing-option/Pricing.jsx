@@ -234,6 +234,7 @@ const Pricing = ({handleScrollToHero}) => {
                                     placeholder="Vin Number"
                                     className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
                                     {...register('vin_number', { required: 'VIN number is required' })}
+                                    onChange={() => setShowPayPal(false)}
                                     />
                                 {errors.vin_number && <span className="text-red-500 ml-2 text-sm">{errors.vin_number.message}</span>}
                             </div>
