@@ -143,6 +143,7 @@ const ReportForm = ({ values, isFocus, selectedPrice }) => {
                             type="text"
                             id="verification_number"
                             {...register('vin_number', { required: 'Vin number is required' })}
+                            onChange={() => setShowPayPal(false)}
                         />
                         {errors.vin_number && (
                             <p className="text-red-500 text-xs ml-1 mt-1">{errors.vin_number.message}</p>
