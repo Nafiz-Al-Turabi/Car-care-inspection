@@ -11,7 +11,7 @@ const Footer = ({handleScrollToHero}) => {
             <div className="max-w-[1320px] mx-auto px-4 2xl:px-0">
                 <div className="flex flex-col md:flex-row justify-between gap-4 md:gap-0">
                     {/* Logo and Main Text */}
-                    <div className="mb-4 md:mb-0">
+                    <div className="mb-4 md:mb-0 ">
                         <img
                             src={footerLogo}
                             alt="Global Inspection Hub Logo"

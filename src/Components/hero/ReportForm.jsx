@@ -21,6 +21,7 @@ const ReportForm = ({ values, isFocus, selectedPrice }) => {
     }, [values, isFocus]);
 
     const onSubmit = async (data) => {
+        console.log('data', data)
         const apiKey = '5BgOoOylR3LigeMu6/UYzw==Ft9V8qCNjkGjU9Mf'; // Replace with your Ninja API key
         const vin = data.vin_number;
         setLoading(true);
@@ -107,14 +108,22 @@ const ReportForm = ({ values, isFocus, selectedPrice }) => {
                 <div className="mt-4 flex flex-col gap-4">
                     <div>
                         <input
-                            ref={emailInputRef}
                             className="border border-[#cecece] rounded-lg py-[12.5px] px-[15px] bg-[#EFEFEF] w-full outline-none focus:border-green-400"
                             required
                             name="email"
                             placeholder="Your Email"
                             type="email"
                             id="email"
-                            {...register('email', { required: 'Email is required' })}
+                            {...register('email', { 
+                                required: 'Email is required',
+                                // onBlur: () => {
+                                //     console.log(emailInputRef.current?.value);
+                                // }
+                            })}
+                            ref={(e) => {
+                                register('email').ref(e); // Pass the ref to react-hook-form
+                                emailInputRef.current = e; // Assign the ref for external use
+                            }}
                         />
                         {errors.email && (
                             <p className="text-red-500 text-xs mt-1 ml-1">{errors.email.message}</p>
