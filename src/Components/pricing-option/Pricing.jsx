@@ -185,7 +185,7 @@ const Pricing = ({handleScrollToHero}) => {
 
                 <PayPalScriptProvider
                     options={{
-                        "client-id": "AWjupKGA-YfZQhoFQ9d1WBCUlh-HEDEx51NsMhk3KaAcAy3cqF0fyCp5aRCjZAQvlGzZfWCiIg15cFhk",
+                        "client-id": "Adx1w5isKGjBSUxBXIdqd8K-5eMbZKCwbFWQ2ZB-DJG2pqYQwVN3txUh0YM0HyGBNDW2VZyVEJ9gzSG8",
                         currency: "USD",
                     }}
                 >
