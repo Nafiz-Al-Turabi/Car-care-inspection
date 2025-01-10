@@ -21,7 +21,7 @@ const Home = () => {
         }
     }, [location]);
     const handleScrollToHero = (price) => {
-        console.log('price', price)
+        // console.log('price', price)
         setSelectedPrice(price);
         setValue(false);
         setTimeout(() => {

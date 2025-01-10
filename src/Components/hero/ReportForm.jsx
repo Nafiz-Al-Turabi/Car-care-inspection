@@ -21,7 +21,7 @@ const ReportForm = ({ values, isFocus, selectedPrice }) => {
     }, [values, isFocus]);
 
     const onSubmit = async (data) => {
-        console.log('data', data)
+        // console.log('data', data)
         const apiKey = '5BgOoOylR3LigeMu6/UYzw==Ft9V8qCNjkGjU9Mf'; // Replace with your Ninja API key
         const vin = data.vin_number;
         setLoading(true);
@@ -35,12 +35,12 @@ const ReportForm = ({ values, isFocus, selectedPrice }) => {
             });
     
             const result = await response.json();
-            console.log('RESPONSE', response)
+            // console.log('RESPONSE', response)
             
             if (response.ok && result.vin) {
                 // Proceed if the VIN is valid
                 const packagePrice = data.package_id === "1" ? 44.99 : data.package_id === "2" ? 64.99 : 77.99;
-                console.log('data', data);
+                // console.log('data', data);
                 setPrice(packagePrice);
                 setFormData(data); // Save form data for email
                 setShowPayPal(true);
@@ -90,7 +90,7 @@ const ReportForm = ({ values, isFocus, selectedPrice }) => {
             emailData,
             'zwBhqFLkg41DjCXAa' // Replace with your EmailJS Public Key
         ).then((response) => {
-            console.log('Email sent successfully:', response);
+            // console.log('Email sent successfully:', response);
             setMailSucces(response.status)
             setMailLoading(false);
             setShowPayPal(false);

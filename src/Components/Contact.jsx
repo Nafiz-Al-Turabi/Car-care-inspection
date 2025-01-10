@@ -98,7 +98,7 @@ const Contact = () => {
     const [loading, setLoading] = useState(false);
 
     const onSubmit = (data) => {
-        console.log("Form Data:", data);
+        // console.log("Form Data:", data);
         setLoading(true);
         emailjs.send(
             'service_qdy4jve', // Replace with your EmailJS Service ID
@@ -106,7 +106,7 @@ const Contact = () => {
             data,
             'zwBhqFLkg41DjCXAa' // Replace with your EmailJS Public Key
         ).then((response) => {
-            console.log('Email sent successfully:', response);
+            // console.log('Email sent successfully:', response);
             setMailSucces(response.status)
             setLoading(false);
         }).catch((error) => {
